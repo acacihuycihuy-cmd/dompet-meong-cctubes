@@ -1,0 +1,62 @@
+{
+  "id": "./",
+  "name": "Dompet Meong",
+  "short_name": "Dompet Meong",
+  "description": "Catatan keuangan pribadi: scan struk, atur anggaran, isi celengan, dengan tiga gaya tampilan (Lucu, Simpel, Elegan).",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff4f8",
+  "theme_color": "#ffc2d6",
+  "categories": [
+    "finance",
+    "productivity",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshots/gaya-lucu.png",
+      "sizes": "780x1688",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Gaya Lucu: kucing dan warna pastel"
+    },
+    {
+      "src": "screenshots/gaya-simpel.png",
+      "sizes": "780x1688",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Gaya Simpel: bersih dan rapi"
+    },
+    {
+      "src": "screenshots/gaya-elegan.png",
+      "sizes": "780x1688",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Gaya Elegan: gelap dan mewah"
+    }
+  ]
+}
